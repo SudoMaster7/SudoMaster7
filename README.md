@@ -49,7 +49,7 @@ I founded **SUDO**, a digital solutions studio that helps small businesses autom
 
 ## 🚀 Featured Work
 
-> Full case studies (challenge, architecture, results) at **[portifolioleobrito.vercel.app](https://portifolio.deusudo.com/en)**
+> Full case studies (challenge, architecture, results) at **[https://portifolio.deusudo.com/](https://portifolio.deusudo.com/en)**
 
 ### Client projects (private repositories)
 
